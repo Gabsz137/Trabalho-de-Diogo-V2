@@ -1,0 +1,27 @@
+/* Responsividade */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .catalogo {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .menu ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+  .catalogo {
+    grid-template-columns: 1fr;
+  }
+  .menu ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

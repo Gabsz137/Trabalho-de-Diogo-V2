@@ -1,0 +1,96 @@
+{
+  "mensagem": "Catálogo carregado com sucesso!",
+  "total": 10,
+  "Produtos": [
+    {
+      "id": 0,
+      "titulo": "Alien, o Oitavo Passageiro",
+      "duracao": "117 minutos",
+      "diretor": "Ridley Scott",
+      "categoria": "Terror / Ficção científica / Suspense",
+      "enredo": "A tripulação da nave espacial Nostromo é despertada e enfrenta um organismo alienígena mortal.",
+      "imagem": "https://image.tmdb.org/t/p/w1280/yH05Ft4egz5DYy4SLWYYuVMoGqC.jpg"
+    },
+    {
+      "id": 1,
+      "titulo": "Pânico 6 (Scream VI)",
+      "duracao": "122 minutos",
+      "diretor": "Matt Bettinelli-Olpin & Tyler Gillett",
+      "categoria": "Terror / Slasher / Mistério / Horror moderno",
+      "enredo": "Sobreviventes de massacres enfrentam um novo serial killer em Nova York.",
+      "imagem": "https://th.bing.com/th/id/OIP.bVgxIUXeasnbfd4mnCZ8QQHaJQ"
+    },
+    {
+      "id": 2,
+      "titulo": "Jurassic Park: O Parque dos Dinossauros",
+      "duracao": "127 minutos",
+      "diretor": "Steven Spielberg",
+      "categoria": "Aventura / Ficção científica / Suspense",
+      "enredo": "Um parque com dinossauros recriados entra em caos quando os sistemas falham.",
+      "imagem": "https://media.fstatic.com/VNm2BBGKLkB2o0J7f3Xh41gugLs=/fit-in/290x478/smart/media/movies/covers/2011/04/54fb07e6501a8776436bade05be5e401.jpg"
+    },
+    {
+      "id": 3,
+      "titulo": "Jumanji: Bem-vindo à Selva",
+      "duracao": "119 minutos",
+      "diretor": "Jake Kasdan",
+      "categoria": "Aventura / Comédia / Fantasia",
+      "enredo": "Quatro adolescentes são sugados para dentro de um videogame selvagem.",
+      "imagem": "https://br.web.img2.acsta.net/pictures/17/09/21/18/18/4554164.jpg"
+    },
+    {
+      "id": 4,
+      "titulo": "Mad Max: Estrada da Fúria",
+      "duracao": "120 minutos",
+      "diretor": "George Miller",
+      "categoria": "Aventura / Ação / Pós-apocalíptico",
+      "enredo": "Max e a Imperatriz Furiosa tentam fugir de um tirano do deserto.",
+      "imagem": "https://fr.web.img3.acsta.net/pictures/15/04/14/18/30/215297.jpg"
+    },
+    {
+      "id": 5,
+      "titulo": "Uncharted",
+      "duracao": "116 minutos",
+      "diretor": "Ruben Fleischer",
+      "categoria": "Aventura / Ação",
+      "enredo": "Nathan Drake e Sully caçam tesouros pelo mundo enfrentando traições.",
+      "imagem": "https://pics.filmaffinity.com/uncharted-417211360-large.jpg"
+    },
+    {
+      "id": 6,
+      "titulo": "O Hobbit: Uma Jornada Inesperada",
+      "duracao": "169 minutos",
+      "diretor": "Peter Jackson",
+      "categoria": "Aventura / Fantasia / Épico",
+      "enredo": "Bilbo Bolseiro é convocado para recuperar o reino dos anões.",
+      "imagem": "https://m.media-amazon.com/images/S/pv-target-images/44d0094d9ce407c1f030180b72a7056b5ee6dbefaedb3c5f11ae5c3d9d695a83.jpg"
+    },
+    {
+      "id": 7,
+      "titulo": "A Viagem de Chihiro",
+      "duracao": "125 minutos",
+      "diretor": "Hayao Miyazaki",
+      "categoria": "Animação / Fantasia / Aventura",
+      "enredo": "Chihiro entra num mundo mágico e precisa salvar seus pais transformados em porcos.",
+      "imagem": "https://images.justwatch.com/poster/265231008/s718/a-viagem-de-chihiro.jpg"
+    },
+    {
+      "id": 8,
+      "titulo": "Procurando Nemo",
+      "duracao": "100 minutos",
+      "diretor": "Andrew Stanton",
+      "categoria": "Animação / Aventura / Família / Drama leve",
+      "enredo": "Um peixe-palhaço atravessa oceanos para encontrar seu filho desaparecido.",
+      "imagem": "https://image.tmdb.org/t/p/original/djbivExXSZb0sTO8uYaaQC5vMRM.jpg"
+    },
+    {
+      "id": 9,
+      "titulo": "Homem-Aranha: Através do Aranhaverso",
+      "duracao": "140 minutos",
+      "diretor": "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
+      "categoria": "Animação / Aventura / Filme de super-herói",
+      "enredo": "Homem-Aranha enfrenta desafios no multiverso e protege sua existência.",
+      "imagem": "https://uploads.jovemnerd.com.br/wp-content/uploads/2023/01/haaav_cartaz_b2b_6072x9000px_data_1349x2000_thumbnail__v16u877jw-760x1127.jpg"
+    }
+  ]
+}

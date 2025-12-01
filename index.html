@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Filmes</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script defer src="produtos.js"></script>
+  <script defer src="main.js"></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1>StreamPLUS</h1>
+
+    <nav class="menu">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#favoritos">Favoritos</a></li>
+        <li><a href="#assistidos">Assistidos</a></li>
+        <li><a href="#perfil">Perfil</a></li>
+        <li><a href="#config">Configurações</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- BOTÃO CARREGAR -->
+  <button id="carregar" class="btn-carregar">Carregar filmes</button>
+
+  <!-- AREA FUNCIONAL -->
+  <section id="areaFuncional" class="hidden">
+
+    <!-- BUSCA -->
+    <input type="text" id="busca" class="campo-busca" placeholder="Buscar filmes..." />
+    <p id="mensagemBusca" class="mensagem"></p>
+
+    <!-- FILTROS -->
+    <div class="filtros">
+
+      <select id="categoria">
+        <option value="todas">Todas as categorias</option>
+        <option value="Terror">Terror</option>
+        <option value="Aventura">Aventura</option>
+        <option value="Animação">Animação</option>
+      </select>
+
+      <select id="ordenar">
+        <option value="">Ordenar...</option>
+        <option value="nomeAZ">Nome (A–Z)</option>
+        <option value="nomeZA">Nome (Z–A)</option>
+        <option value="precoMenor">Preço (menor → maior)</option>
+        <option value="precoMaior">Preço (maior → menor)</option>
+      </select>
+
+    </div>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <main id="home" class="catalogo"></main>
+
+  <section id="favoritos" class="hidden"><h2>Favoritos</h2><div id="lista-favoritos"></div></section>
+  <section id="assistidos" class="hidden"><h2>Assistidos</h2><div id="lista-assistidos"></div></section>
+  <section id="perfil" class="hidden"><h2>Perfil</h2><p>Nome do usuário: gabs</p></section>
+  <section id="config" class="hidden"><h2>Configurações</h2><p>Em breve...</p></section>
+
+</body>
+</html>
